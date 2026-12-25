@@ -11,8 +11,8 @@ These days I'm focused on robotics, motor control, and industrial I/O. Available
 ### 🤖 [balance_bot](https://github.com/lusher00/balance_bot)
 Self-balancing inverted pendulum on BeagleBone Blue. Custom MPU-9250 DMP driver from scratch, cascaded PID (balance / position / heading), RoboClaw 2×15A motor controller, SBUS RC input, WebSocket telemetry, web dashboard, and a SwiftUI iOS companion app.
 
-### 🔌 IIO-1000 — Industrial I/O Board
-KiCad PCB design in progress. ATmega1284P, MC33978 multi-switch detect, BTS7008 high-side switches, DRV8876 motor drivers, CAN FD, isolated RS-485, W5500 Ethernet. Targeting rugged maker/industrial use with automotive-grade components.
+### 🔌 [Robust IO](https://github.com/lusher00/Robust-IO)
+24 V I/O board with switch inputs, high-side outputs, motor drivers and CAN, designed in KiCad. It has run on the bench.
 
 ### 📡 [TuneHUD](https://github.com/lusher00/tunehud)
 Raspberry Pi 5 telemetry HUD and data visualization platform. Python asyncio WebSocket gateway with a plugin architecture bridging hardware (ODrive, Modbus, BLE, serial, CAN) to web and iOS clients.
