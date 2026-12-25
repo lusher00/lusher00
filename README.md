@@ -43,7 +43,7 @@ Parametric timing belt/pulley solver running in the browser. Part of a growing s
 
 ## Lab
 
-Full home electronics lab: 400MHz 4-channel scope with 16-channel logic analyzer, PACE rework station, hot air, microscope, 5 FDM printers, massive dev board and prototyping inventory, commercial Fusion license.
+Full home electronics lab: 400MHz 4-channel scope with 16-channel logic analyzer, 6GHz VNA, 6GHz spectrum analyzer, PACE rework station, hot air, microscope, 5 FDM printers, massive dev board and prototyping inventory, commercial Fusion license.
 
 ---
 
